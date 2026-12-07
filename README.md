@@ -3,9 +3,11 @@
 This public repository contains release metadata and update packages with SHA-256
 checksums for Lab Testing Data Dashboard installations.
 
-## Latest Windows release 0.3.14
+## Latest Windows release 0.3.15
 
-Open **Settings → Updates → Check for updates**, then choose **Apply update**. For a new installation, download the [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.14/LabTestingDataDashboard-Setup-0.3.14.exe). The [v0.3.14 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.14) includes the Windows patch and SHA-256 checksums.
+Open **Settings → Updates → Check for updates**, then choose **Apply update**. The release includes the Windows installer, update patch and SHA-256 checksums. [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.15/LabTestingDataDashboard-Setup-0.3.15.exe) · [v0.3.15 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.15)
+
+Scanning a study or its parent assigns tests to a project named for the study folder. Each folder reads its own specimen workbook. Put `Samples.xlsx` inside each study, or place study-named workbooks in their common parent. Right-click a project and choose **Link specimen workbook** to select a file explicitly. The summary uses the complete Mouse ID from that workbook. **Rename project** keeps the folder link. **Delete project** moves its tests to **Unassigned Tests** and keeps their files, results and notes.
 
 Projects discovers `.xlsx` workbooks with `Samples` in their names, including `ProjectSamples.xlsx`. It reads numeric ages and Excel formulas that return weeks and days. For example, `25weeks,4days` displays as 25.57 weeks. Optional fields containing `N/A` or Excel errors are treated as missing. Press **F5** to refresh the project after installing the update.
 
