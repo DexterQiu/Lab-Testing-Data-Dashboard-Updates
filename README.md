@@ -3,7 +3,17 @@
 This public repository contains release metadata and update packages with SHA-256
 checksums for Lab Testing Data Dashboard installations.
 
-## Latest release 0.3.11
+## Latest Windows release 0.3.13
+
+Open **Settings → Updates → Check for updates**, then choose **Apply update**. For a new installation, download the [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.13/LabTestingDataDashboard-Setup-0.3.13.exe). The [v0.3.13 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.13) includes the Windows patch and SHA-256 checksums.
+
+Scan the study folder, the specimen folder, or its same-named raw-data subfolder. For example, a test in `F-A-1071/F-A-1071` displays the full Mouse ID and matches the `F-A-1071` row of the Samples workbook. Older numeric test folders still match a unique mouse number. Acquisition files can keep their original names.
+
+You can scan `Stanford Collab` directly or scan its containing folder. Place the workbook in the study folder, beside the raw data, or one directory above or below the sample/test folder. When a folder is renamed under a scanned root, the app can reconnect the existing test, notes and previous results using a unique match to its acquisition files. **Clear missing** beneath the file tree clears stale entries across scanned roots.
+
+MATLAB is the default postprocessing backend. Automatic and manual biaxial extraction default to a force calibration factor of **0.66**. Previously saved preferences take precedence. Mac users with source access can use the same changes by following the [Mac source installation instructions](#run-on-macos-from-source).
+
+## Version 0.3.11
 
 Download [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.11/LabTestingDataDashboard-Setup-0.3.11.exe), [unsigned Mac installer for Apple silicon](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.11/LabTestingDataDashboard-0.3.11-macOS-arm64.pkg) or [unsigned Mac installer for Intel](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.11/LabTestingDataDashboard-0.3.11-macOS-x86_64.pkg). Both Mac packages target macOS 15 and later. The [release page](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.11) includes the Windows update patch and checksums for all four downloads.
 
@@ -31,7 +41,7 @@ bash scripts/setup-macos.sh && .venv/bin/python -m lab_testing_dashboard
 
 Setup looks for Python 3.11 or newer, including an interpreter available as `python3`. If it reports that Python is missing or too old, install the standard **Python 3.13 macOS installer**, open **Applications → Python 3.13 → Install Certificates.command**, and rerun the setup command in the same checkout. [Python downloads for macOS](https://www.python.org/downloads/macos/)
 
-The dashboard opens your existing catalog under the same Mac account. For later launches, run `.venv/bin/python -m lab_testing_dashboard`. To update, quit the dashboard, run `git pull --ff-only`, then repeat the setup and launch command. The v0.3.12 Intel and Apple silicon installers are available to repository members as GitHub Actions test artifacts. [Mac build verification](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard/actions/runs/44200965055)
+The dashboard opens your existing catalog under the same Mac account. For later launches, run `.venv/bin/python -m lab_testing_dashboard`. To update, quit the dashboard, run `git pull --ff-only`, then repeat the setup and launch command. Unsigned installers for Intel and Apple silicon are available to repository members as test artifacts. [Mac build verification](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard/actions/workflows/macos.yml)
 
 ## Version 0.3.10
 
