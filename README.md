@@ -3,9 +3,11 @@
 This public repository contains release metadata and update packages with SHA-256
 checksums for Lab Testing Data Dashboard installations.
 
-## Latest Windows release 0.3.15
+## Latest Windows release 0.3.16
 
-Open **Settings → Updates → Check for updates**, then choose **Apply update**. The release includes the Windows installer, update patch and SHA-256 checksums. [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.15/LabTestingDataDashboard-Setup-0.3.15.exe) · [v0.3.15 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.15)
+Open **Settings → Updates → Check for updates**, then choose **Apply update**. The release includes the Windows installer, update patch and SHA-256 checksums. [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.16/LabTestingDataDashboard-Setup-0.3.16.exe) · [v0.3.16 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.16)
+
+In **Projects**, **Progress** beside **Status** tracks ring measurement, biaxial data extraction, passive biaxial mechanical analysis and inverse modeling. Hover over the progress cell to see the files behind it. In **Tests → Overview → Test Workflow**, check or uncheck a stage to record a decision, or choose **Use detected results** to resume automatic tracking. Postprocessing and Batch show the reason when a procedure is grayed out.
 
 Scanning a study or its parent assigns tests to a project named for the study folder. Each folder reads its own specimen workbook. Put `Samples.xlsx` inside each study, or place study-named workbooks in their common parent. Right-click a project and choose **Link specimen workbook** to select a file explicitly. The summary uses the complete Mouse ID from that workbook. **Rename project** keeps the folder link. **Delete project** moves its tests to **Unassigned Tests** and keeps their files, results and notes.
 
