@@ -3,9 +3,11 @@
 This public repository contains release metadata and update packages with SHA-256
 checksums for Lab Testing Data Dashboard installations.
 
-## Latest Windows release 0.3.13
+## Latest Windows release 0.3.14
 
-Open **Settings → Updates → Check for updates**, then choose **Apply update**. For a new installation, download the [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.13/LabTestingDataDashboard-Setup-0.3.13.exe). The [v0.3.13 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.13) includes the Windows patch and SHA-256 checksums.
+Open **Settings → Updates → Check for updates**, then choose **Apply update**. For a new installation, download the [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.14/LabTestingDataDashboard-Setup-0.3.14.exe). The [v0.3.14 release](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.14) includes the Windows patch and SHA-256 checksums.
+
+Projects discovers `.xlsx` workbooks with `Samples` in their names, including `ProjectSamples.xlsx`. It reads numeric ages and Excel formulas that return weeks and days. For example, `25weeks,4days` displays as 25.57 weeks. Optional fields containing `N/A` or Excel errors are treated as missing. Press **F5** to refresh the project after installing the update.
 
 Scan the study folder, the specimen folder, or its same-named raw-data subfolder. For example, a test in `F-A-1071/F-A-1071` displays the full Mouse ID and matches the `F-A-1071` row of the Samples workbook. Older numeric test folders still match a unique mouse number. Acquisition files can keep their original names.
 
