@@ -19,6 +19,17 @@ You can scan `Stanford Collab` directly or scan its containing folder. Place the
 
 MATLAB is the default postprocessing backend. Automatic and manual biaxial extraction default to a force calibration factor of **0.66**. Previously saved preferences take precedence. Mac users with source access can use the same changes by following the [Mac source installation instructions](#run-on-macos-from-source).
 
+## Recover a Mac installation with a certificate error
+
+If v0.3.11 reports `CERTIFICATE_VERIFY_FAILED`, download the corrected installer once in your browser. The v0.3.16 dashboard uses the Mac’s system certificate trust for update checks and downloads.
+
+1. Open **Apple menu → About This Mac**. Choose **arm64** for an Apple M-series chip or **x86_64** for an Intel processor.
+2. Sign in to GitHub with access to the dashboard source and download the matching v0.3.16 test build. Unzip the download and leave the `.pkg` and its `.pkg.sha256` file together. [Apple Silicon download](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard/actions/runs/47941125250/artifacts/16115075992) · [Intel download](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard/actions/runs/47941125250/artifacts/16115456289)
+3. In the installed dashboard, open **Settings → Updates → Reinstall from update package…** and select the extracted `.pkg`. This option makes a catalog backup, verifies the checksum locally and opens macOS Installer. Finish the installation and reopen **Lab Testing Data Dashboard** from Applications.
+4. Open **Settings → Updates → Check for updates** to confirm the connection. The Mac test installer is unsigned and requires macOS 15 or later. The project also provides source installation instructions. [Mac source installation](#run-on-macos-from-source)
+
+GitHub Actions artifacts expire. You can find newer **macOS-test-arm64** and **macOS-test-x86_64** downloads under the latest successful run. [Private Mac test builds](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard/actions/workflows/macos.yml)
+
 ## Version 0.3.11
 
 Download [Windows setup](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.11/LabTestingDataDashboard-Setup-0.3.11.exe), [unsigned Mac installer for Apple silicon](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.11/LabTestingDataDashboard-0.3.11-macOS-arm64.pkg) or [unsigned Mac installer for Intel](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/download/v0.3.11/LabTestingDataDashboard-0.3.11-macOS-x86_64.pkg). Both Mac packages target macOS 15 and later. The [release page](https://github.com/DexterQiu/Lab-Testing-Data-Dashboard-Updates/releases/tag/v0.3.11) includes the Windows update patch and checksums for all four downloads.
